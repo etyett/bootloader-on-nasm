@@ -22,4 +22,5 @@ bits 16
 times 510-($-$$) db 0
 dw 0xaa55
 
-%include 'C:\Users\eneze\Desktop\OS\main.asm'
+%include 'main.asm'
+
